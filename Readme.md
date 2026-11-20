@@ -1,2 +1,2 @@
-## Command to regenerate  resume.pdf after changes
-```xelatex resume.tex```
+## Command to regenerate binod-kafle-resume.pdf after changes
+```xelatex binod-kafle-resume.tex```
